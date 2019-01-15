@@ -1,4 +1,5 @@
 It is no wonder that the United States of America continues to be the most sought-after education destination for students worldwide. What makes the US such an educational hotspot for emigrating students is what we will list down today.
+![Study in United States](http://nakshatraconsultancy.com/wp-content/uploads/2017/11/usa-org-1.png)
  
 1.	The American Life (diversity, high standard of living, global hub)
 Dreaming to live the American life is something that almost every person has engaged in, sometime or the other. The highest standard of living there is, the richest amalgamation of global cultures, the boundless opportunities to excel, are all contained in this country of stars and stripes.
