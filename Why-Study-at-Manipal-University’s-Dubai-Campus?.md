@@ -1,0 +1,25 @@
+Manipal Academy of Higher Education is the largest private university in India with students from across 23 disciplines. Having established its presence in Dubai, UAE in 2000, it now enrolls students from 26 countries and boasts of a state-of-the-art campus spread over 750,000 square feet. Its campus at Dubai International Academic City (DIAC) bears laboratories in engineering, biotechnology and information technology with cutting-edge resources and the region’s best studios and workshops for media & communications & interior design programs.
+The University bears the following accreditations. It is approved by both the UGC and MHRD, the Government of India. It is permitted by KHDA, the Government of Dubai and is an Academic Partner of Dubai International Academic City. It has more than 80 collaborations with Universities across the globe and students, especially those studying Engineering and Business Administration, have the option of going on exchange trips to international partner universities. Transferring credits to partner universities in the US, UK or other countries as part of their [Higher Education Abroad](https://www.studies-overseas.com/) is also an open option. 
+
+The article focuses on details of programs offered and the special concession to Indian students provided for a limited time. 
+![Manipal University Dubai](https://images.shiksha.com/mediadata/images/1495175037phpYdLai7.jpeg)
+
+## Management Programs
+The 2-year Master of Business Administration provides the skills and knowledge in various business functions such as marketing, finance, operations, healthcare, and human resources management. The best advantage is that it is an evening program to enable students to work during the day. The program also enables the students to apply the skills acquired in the program to solve real-life business problems. Fresh graduates, as well as working executives or self-employed professionals, are eligible to take admission to the MBA program. The only prerequisite is to have a Bachelor’s Degree from a recognized university and adequate English proficiency.
+Post Graduate Diploma in Logistics & Supply Chain is also a popular program offered by the School of Business. It has been specially designed for working professionals who want to pursue a career in Logistics and Supply Chain Management and aims to provide a complete insight into this specialized domain.
+
+## Engineering and IT Programs 
+Both BTech and MTech programs are offered at the School of Engineering. The specializations offered for BTech in Engineering include the following disciplines; Chemical, Civil, Computer Science, Mechanical, Mechatronics, and Electrical & Electronics. 
+MTech is offered in the following domains; Digital Electronics & Advanced Communication, Manufacturing Engineering Technology, Construction Engineering & Management, and Engineering Management.
+MSc in Information Sciences is also a highly sought-after program for International students interested to [Study in Dubai](https://www.evernote.com/shard/s730/client/snv?noteGuid=6acecef2-7181-48e1-b5ae-b54f655e5ea6&noteKey=7ef66e166e236808382d4c10708d1736&sn=https%3A%2F%2Fwww.evernote.com%2Fshard%2Fs730%2Fsh%2F6acecef2-7181-48e1-b5ae-b54f655e5ea6%2F7ef66e166e236808382d4c10708d1736&title=Study%2BOptions%2Bfor%2BAerospace%2BEngineering%2Bin%2BDubai) at Manipal University. 
+
+## Programs in Life Sciences
+The School of Life Sciences has a list of popular programs for students of which the MSc in Medical Biotechnology and MSc Molecular Biology & Human Genetics are specialized programs tailored to the advances in the field of Life Sciences and lead to excellent opportunities for students with promising careers ahead. 
+
+## Other Programs
+There are many other attractive options that interested students can take up such as MA in Interior Design, MA in Media & Communication, B.Com Professional, BA Humanities and Certificate Programs in Interior Design and Graphic Design. 
+
+## Exclusive Opportunity for Indian Students
+Taking into account the application and registration fee, Exam fee and Technology fee, the regular cost of these courses ranges from AED 33495 to 41738 per year for the September 2019 intake. However, Manipal University’s Dubai campus has provided a special discount for limited Indian students on a first come first served basis such that the entire cost per year comes down to AED 29400 per year for the selected Indian students.
+
+It is advised that students take the benefit of this great opportunity and enroll at the soonest at Manipal, Dubai to enhance their career options while getting a top-notch education. The frequent question that students have as to [How to Get Admission in Dubai institutions](https://www.studies-overseas.com/country/study-in-dubai) institutions can be taken care of by consulting trusted study-abroad consultants which would help the students streamline the entire admission process in addition to providing all allied services such as education loan assistance.
