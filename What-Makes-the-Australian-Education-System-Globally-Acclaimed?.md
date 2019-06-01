@@ -11,7 +11,7 @@ Standards have been laid down for the institutions that cover the range of servi
 
 All these specifications make the student’s tenure in Australia highly rewarding, ensuring student satisfaction and ultimately, progress. 
 The Act lays down the following conditions for overseas students:
-1.	Satisfying all student visa requirements while [https://www.studies-overseas.com/country/study-in-australia](Studying in Australia for International Students).
+1.	Satisfying all student visa requirements while [Studying in Australia for International Students](https://www.studies-overseas.com/country/study-in-australia).
 2.	Maintaining a valid Overseas Student Health Cover (OSHC) throughout the duration of stay in Australia.
 3.	Maintaining the level of progress as specified by the institution of study.
 4.	Informing the institution of any change in address.
