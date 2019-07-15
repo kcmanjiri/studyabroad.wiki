@@ -1,0 +1,19 @@
+Students planning for studying in Australia are often seeking for some basic information to make an academic career. The below are the basic questions you can ask yourself and explore the answers to know – [how to get admission in Australia](https://www.studies-overseas.com/country/study-in-australia) for higher studies. 
+
+![Check-List to Get Admission in Australia](https://www.evernote.com/shard/s730/res/cbcf5d2a-f3be-41d5-b5a0-691e7083bd0d)
+
+1.	What is your subject of interest and level of education you wish to take?
+Once you have completed a particular academic level i.e. 10+2, bachelor’s or master’s; you can apply for the next level of education. For the same, you need to choose your field of study and particular subject of specialization that you wish to take. The choice of subject should be in line with your previous academic or professional career and a suitable course in Australia. This can help you for your visa interview as well. 
+2.	Which College/ University do you wish to apply for?
+Every student looks for student support, educational benefits, easy entry eligibilities and availability of your course and overall good experience to [study in Australia for international students](https://www.behance.net/gallery/78682253/Factors-Related-to-Study-in-Australia). For this matter, Australia has the world’s top 1 - 2% of universities to offer higher and technical education to international students. Lastly, explore information about the city where the college/ university is located so as to calculate your living expenses during your studies. 
+3.	When can you apply to the college/ university for your admission?
+There are two major intakes to start your academic year in Australia – February and July and an optional intake of November. You should hence plan your application at least 4 to 6 months in advance to your tentative course start date. 
+4.	Are there any language/ aptitude tests to be written?
+Australia is an English-speaking country and hence requires IELTS/ PTE or TOEFL to prove your language proficiency. For aptitude tests, hardly few academic institutes ask for GRE or GMAT as per the course you select and level of education.  You need to fulfil the eligible required scores for the tests as per the college/ university. 
+5.	What documents have I to prepare to submit my application?
+You should ensure that you have all your academic marksheets, degree certificates (if applicable) and statement of purpose that explain your intent to study in Australia and the particular college/ university. Check for any scholarships that are applicable while applying for your admission, so you can arrange for necessary documents to apply for the scholarship as well. 
+6.	How much funds are required and how do I arrange it?
+The approximate education fees of the entire course ($25,000 to $35,000 per year) and your cost of living ($20,290 per year) as per the city you choose, make a total of your expenses. Hence you need to arrange for funds for the total expenses. You can also check for educational loan for financial assistance for your education in Australia.
+7.	When will I receive my acceptance of admission?
+Usually, the application results are conveyed within 2 weeks. Once you receive your Letter of Offer, you can accept the same. Later, on providing the necessary documents and paying the fees, you will later receive an Electronic Confirmation of Enrolment. You can now apply for the Australia Student Visa. 
+Generally, the entire process can be complicated for the student and the parents to do it by themselves. Hence, it is advisable to seek professional guidance from some educational consultants. There are multiple consultants, but you can always reach out to the [best overseas education consultants in India](https://www.studies-overseas.com/) to help you with the entire process of admission to getting your visa for a successful attempt and a fruitful academic career. 
