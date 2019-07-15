@@ -1,6 +1,6 @@
 Students planning for studying in Australia are often seeking for some basic information to make an academic career. The below are the basic questions you can ask yourself and explore the answers to know – [how to get admission in Australia](https://www.studies-overseas.com/country/study-in-australia) for higher studies. 
 
-![Check-List to Get Admission in Australia](https://www.evernote.com/shard/s730/res/cbcf5d2a-f3be-41d5-b5a0-691e7083bd0d)
+![List to Get Admission in Australia](https://www.evernote.com/shard/s730/res/cbcf5d2a-f3be-41d5-b5a0-691e7083bd0d)
 
 1.	What is your subject of interest and level of education you wish to take?
 Once you have completed a particular academic level i.e. 10+2, bachelor’s or master’s; you can apply for the next level of education. For the same, you need to choose your field of study and particular subject of specialization that you wish to take. The choice of subject should be in line with your previous academic or professional career and a suitable course in Australia. This can help you for your visa interview as well. 
