@@ -1,6 +1,8 @@
 Studying in Sweden can be an extremely pleasant experience, due to its education in English in the first place and the quality of education it offers. The culture and lifestyle is warm and welcoming for international immigrants and students. The history of Sweden intellect and the progressive outlook to life, make Sweden stand as a versatile destination for higher education. 
-![](https://www.nairaland.com/attachments/9910298_bestuniversitiesinswedenforinternationalstudents_png7ebcffc906ace16e3131d152fe05624e)
+
 To talk of the [list of universities in Sweden for international students](https://studies-overseas.com/university/sweden), the five best universities in Sweden as per the QS Ranking are as listed below that can help you plan your higher education in Sweden.
+
+![](https://www.nairaland.com/attachments/9910298_bestuniversitiesinswedenforinternationalstudents_png7ebcffc906ace16e3131d152fe05624e)
 
 1.	Uppsala University: is in the famous and one of the largest cities of Sweden in Uppsala. Uppsala is popularly known as the city of culture for its music, museums, and garden. 
 •	The university offers various bachelor’s, masters and doctoral studies for various subjects like game design and graphics, project management, energy transition and more for local and international students to [study in Sweden](https://www.studies-overseas.com/country/study-in-sweden). 
