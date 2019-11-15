@@ -33,7 +33,7 @@ A quick view of Best France Universities according to the Financial Times Rankin
 6. EM Strasbourg Business School
 7. Institut Superieur du commerce de Paris- ICS
 
-The best part is that the above [list of universities for International students](https://studies-overseas.com/university/france) not only offers the best courses but also teaches those courses in English. So, you need not worry about preparing for French before leaving your home country anymore.
+The best part is that the above [list of universities in France for International students](https://studies-overseas.com/university/france) not only offers the best courses but also teaches those courses in English. So, you need not worry about preparing for French before leaving your home country anymore.
 
 ### Language No More A Barrier:
 Learning a language for migration can be effort taking, but learning when you are amidst them, gets easier. For the same, there are many government French classes that provide coaching for free. The enrolment is barely 5 to 10 Euros. Tests are also conducted that encourage you to learn better and certificates are awarded to prove your language proficiency that is helpful in your academic curriculum too.
