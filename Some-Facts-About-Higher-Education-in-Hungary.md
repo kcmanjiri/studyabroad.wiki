@@ -5,21 +5,34 @@ A huge number of international students migrate to European countries for higher
 ### Over 500 Courses to Study
 You might perceive language as a challenge when it comes to studies in a foreign land. But don’t worry. A lot of courses are taught in the English language besides German, Hungarian and French language in universities and colleges of Hungary. International students are free to opt course that best fits their interests. The duration of integrated programs offered across a few study fields spans 5 to 6 years. At the end of the integrated program, students receive a bachelor’s as well as a master’s degree. Doctoral programs are covered within 4 years of study and 2 years of research in the corresponding field.
 Some of the most sought-after courses are
+
 •	International Management
+
 •	Financial Management
+
 •	Computer Science Engineering
+
 •	Agricultural Engineering
+
 •	Mechatronic Engineering
+
 Hungary is also well-known for its education in the medical field. For more information on degree programs and courses offered in Hungary, feel free to reach out to [Study Abroad Consultants in India](https://www.studies-overseas.com/). They do not charge any consultation fee. 
 
 ### Higher Education Institutions
 The first and the oldest education institution in Hungary was established in 14th Century in the year 1367! Hungary is now home to 65 higher education institutions of which 28 are funded by the state government, 26 by Church authorities and 11 of them are private institutions. A few reputed educational institutions are
+
 •	University of Szeged 
+
 •	University of Debrecen
+
 •	University of Pecs
+
 •	Budapest University of Technology and Economics
+
 •	International Business School (IBS)
+
 •	Budapest Metropolitan University of Applied Science
+
 A substantial number of universities and colleges offer higher studies including research in different specializations.
 
 ### How Much Does it Cost?
